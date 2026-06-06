@@ -1,0 +1,20 @@
+# LipSyncModel — Python training pipeline requirements
+# Install with:  pip install -r requirements.txt
+
+# --- Deep learning ------------------------------------------------------------------------------------─
+torch>=2.1.0
+
+# --- ONNX export & verification ------------------------------------------------------------------
+onnx>=1.15.0
+onnxruntime>=1.16.0      # CPU runtime used only in export_onnx.py
+
+# --- Audio I/O ------------------------------------------------------------------------------------------─
+soundfile>=0.12.3        # reading WAV/FLAC files from disk
+librosa>=0.10.1          # resampling inside extract_mfcc()
+
+# --- Numerics / ML utilities ---------------------------------------------------------------------─
+numpy>=1.26.0
+scikit-learn>=1.3.2      # classification_report in train.py
+
+# --- Progress bars ------------------------------------------------------------------------------------─
+tqdm>=4.66.0

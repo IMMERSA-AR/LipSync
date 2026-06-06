@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Generated dataset arrays - regenerate with build_dataset.py (too large for GitHub)
+data/
